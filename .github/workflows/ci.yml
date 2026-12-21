@@ -15,6 +15,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm install
+      - run: npm audit
       - run: npm run typecheck
       - run: npm pack --dry-run
 
@@ -33,4 +34,5 @@ jobs:
         working-directory: examples/${{ matrix.sample }}
         run: |
           npm install
+          npm audit
           npm run build
