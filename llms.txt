@@ -1,0 +1,50 @@
+# Refiner JavaScript SDK
+
+> Official browser SDK for Refiner, the in-app survey product at https://refiner.io. The NPM package is `refiner-js`. The GitHub repository is https://github.com/refiner-io/js-client-npm.
+
+This file maps the package. Product setup, surveys, targeting, and account access are documented on the Refiner website.
+
+When this package is installed, the same files are available locally under `node_modules/refiner-js/`.
+
+## Start here
+
+- [README.md](./README.md): install `refiner-js`, set the Environment ID, identify users, and run a sample app
+- [AGENTS.md](./AGENTS.md): instructions for coding agents that install this SDK or change this repository
+- [methods.md](./methods.md): client methods shipped with the package
+- [Refiner for Agents](https://refiner.io/docs/kb/getting-started/for-agents/): account creation, web application, SDKs, REST API, and MCP
+- [Quickstart](https://refiner.io/docs/kb/getting-started/quickstart/): first live in-app survey
+- [Refiner overview for language models](https://refiner.io/llms.txt): product, pricing, and compliance
+- [Refiner docs index](https://refiner.io/docs/llms.txt): product documentation for language models
+- [Abridged docs](https://refiner.io/docs/llms-small.txt): setup essentials
+
+## Install and run
+
+- Install: `npm install refiner-js`
+- [Install Refiner with NPM](https://refiner.io/docs/kb/install-client/npm-package/)
+- [Sample app index](./examples/README.md)
+- [Vanilla sample](./examples/vanilla/README.md)
+- [Next.js sample](./examples/next-js/README.md)
+- [Vue.js sample](./examples/vue-js/README.md)
+
+## SDK reference
+
+- [JavaScript SDK](https://refiner.io/docs/kb/javascript-client/client-introduction/)
+- [JavaScript SDK reference](https://refiner.io/docs/kb/javascript-client/reference/)
+- [Identify and track users](https://refiner.io/docs/kb/data-index/anonymous-vs-identified-users-mode/)
+- [Troubleshoot JavaScript SDK](https://refiner.io/docs/kb/javascript-client/test-and-debug/)
+- [Content Security Policy](https://refiner.io/docs/kb/sdk-security/content-security-policy/)
+- [Identity Verification](https://refiner.io/docs/kb/sdk-security/identity-verification/)
+- [User consent](https://refiner.io/docs/kb/install-client/user-consent/)
+
+## After the SDK is installed
+
+A published Web App Survey still has to match the user and its launch trigger.
+
+- [Create a survey](https://refiner.io/docs/kb/survey-editor/create/)
+- [Target audience](https://refiner.io/docs/kb/in-app-surveys/target-audience-3/)
+- [Launch trigger](https://refiner.io/docs/kb/in-app-surveys/launch-trigger/)
+- [Publish a survey](https://refiner.io/docs/kb/survey-editor/publish-survey/)
+- [Web application](https://app.refiner.io/)
+- [Create an account](https://app.refiner.io/auth/register)
+- [MCP server](https://refiner.io/docs/kb/integrations/mcp-server/)
+- [Contact support](https://refiner.io/docs/kb/getting-started/contact-support/)

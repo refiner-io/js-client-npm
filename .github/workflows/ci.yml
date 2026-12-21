@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [master, cursor/**]
+  pull_request:
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm install
+      - run: npm run typecheck
+      - run: npm pack --dry-run
+
+  samples:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        sample: [vanilla, next-js, vue-js]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install and build sample
+        working-directory: examples/${{ matrix.sample }}
+        run: |
+          npm install
+          npm run build

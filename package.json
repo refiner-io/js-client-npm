@@ -3,19 +3,80 @@
   "version": "1.3.5",
   "description": "Official NPM wrapper for the Refiner In-App Surveys JavaScript SDK",
   "main": "index.js",
+  "module": "./index.mjs",
   "types": "./index.d.ts",
-  "homepage": "https://refiner.io/",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.js",
+      "default": "./index.js"
+    }
+  },
+  "homepage": "https://refiner.io/docs/kb/install-client/npm-package/",
   "repository": {
     "type": "git",
-    "url": "git://github.com/refiner-io/js-client-npm.git"
+    "url": "https://github.com/refiner-io/js-client-npm.git"
   },
   "keywords": [
+    "refiner",
     "refiner.io",
+    "refiner-js",
     "survey",
-    "in-app surveys"
+    "surveys",
+    "in-app surveys",
+    "in-app-survey",
+    "nps",
+    "csat",
+    "ces",
+    "javascript sdk",
+    "customer feedback"
   ],
-  "bugs": "https://github.com/refiner-io/js-client-npm/issues",
+  "bugs": {
+    "url": "https://github.com/refiner-io/js-client-npm/issues"
+  },
   "author": "Refiner <contact@refiner.io> (https://refiner.io)",
   "license": "MIT",
-  "private": false
+  "private": false,
+  "files": [
+    "index.js",
+    "index.mjs",
+    "index.d.ts",
+    "AGENTS.md",
+    "CLAUDE.md",
+    "llms.txt",
+    "methods.md",
+    ".agents/skills/refiner-js/SKILL.md",
+    "examples/README.md",
+    "examples/vanilla/README.md",
+    "examples/vanilla/package.json",
+    "examples/vanilla/vite.config.js",
+    "examples/vanilla/index.html",
+    "examples/vanilla/.env.example",
+    "examples/vanilla/.gitignore",
+    "examples/vanilla/src",
+    "examples/next-js/README.md",
+    "examples/next-js/package.json",
+    "examples/next-js/next.config.js",
+    "examples/next-js/jsconfig.json",
+    "examples/next-js/tsconfig.json",
+    "examples/next-js/eslint.config.mjs",
+    "examples/next-js/.env.example",
+    "examples/next-js/.gitignore",
+    "examples/next-js/src",
+    "examples/next-js/public",
+    "examples/vue-js/README.md",
+    "examples/vue-js/package.json",
+    "examples/vue-js/vite.config.js",
+    "examples/vue-js/index.html",
+    "examples/vue-js/.env.example",
+    "examples/vue-js/.gitignore",
+    "examples/vue-js/src"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
 }

@@ -14,7 +14,7 @@
     "next": "^16.4.5",
     "react": "^19.3.1",
     "react-dom": "19.3.1",
-    "refiner-js": "latest"
+    "refiner-js": "file:../.."
   },
   "devDependencies": {
     "@types/node": "26.6.6",
