@@ -1,0 +1,8 @@
+examples/**/package-lock.json
+examples/**/node_modules
+examples/**/.env.local
+examples/**/.next
+examples/**/dist
+examples/**/.vscode
+typecheck.ts
+tsconfig.json
